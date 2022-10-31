@@ -8,8 +8,11 @@
 ## Preview of images. 
 
 <p align="center">
-![00018](https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg) 
+  <img width="600" height="200" src="https://www.python.org/python-.png">
 </p>
+
+
+![00018](https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg) 
 
 ![00530](https://user-images.githubusercontent.com/43874183/199022975-742fb5da-e3ce-4153-81b3-a31d989ce1c8.jpg)
 
