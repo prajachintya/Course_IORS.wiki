@@ -7,20 +7,17 @@
 
 ## Preview of images. 
 
-1. ![00018](https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg)
+   ![00018](https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg)
 
 
-1. ![00530](https://user-images.githubusercontent.com/43874183/199022975-742fb5da-e3ce-4153-81b3-a31d989ce1c8.jpg)
+   ![00530](https://user-images.githubusercontent.com/43874183/199022975-742fb5da-e3ce-4153-81b3-a31d989ce1c8.jpg)
+
+
+
+
 ***
-
-
 
 Click [this](https://drive.google.com/file/d/1GX656JqqOyBi_Ef0w65kDGVto-nHrNs9/edit) to find the data!
 
 
 
-
- 
-***
-
-***
