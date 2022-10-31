@@ -8,7 +8,7 @@
 ## Preview of images. 
 
 <p align="center">
-  <img width="600" height="200" src="https://www.python.org/python-.png">
+  <img width="600" height="200" src="https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg">
 </p>
 
 
