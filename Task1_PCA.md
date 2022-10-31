@@ -7,7 +7,7 @@
 
 ## Preview of images. 
 
-   ![00018](https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg)
+<center> ![00018](https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg) </center>
 
 
    ![00530](https://user-images.githubusercontent.com/43874183/199022975-742fb5da-e3ce-4153-81b3-a31d989ce1c8.jpg)
