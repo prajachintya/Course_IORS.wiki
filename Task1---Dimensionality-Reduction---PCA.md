@@ -11,6 +11,10 @@
   <img width="256" height="256" src="https://user-images.githubusercontent.com/43874183/199022893-219ebd06-6cbe-465f-b6df-b765732d8e23.jpg">  <img width="256" height="256" src="https://user-images.githubusercontent.com/43874183/199022975-742fb5da-e3ce-4153-81b3-a31d989ce1c8.jpg">  <img width="256" height="256" src="https://user-images.githubusercontent.com/43874183/199026351-b70e4922-f35d-4dc6-99eb-b14ebf5442b4.jpg">
 </p>
 
+***
+
+Click [this](https://drive.google.com/file/d/1GX656JqqOyBi_Ef0w65kDGVto-nHrNs9/edit) to find the data!
+
 ## 2. Pump Sensors Dataset
 * Dataset source: Public data from the manufacturing industry, Check [this](https://www.kaggle.com/nphantawee/pump-sensor-data ) to view the data!
 * Input Parameters: Sensor reading from 53 sensors installed on the pump
@@ -22,10 +26,6 @@
 
 
 
-
-***
-
-Click [this](https://drive.google.com/file/d/1GX656JqqOyBi_Ef0w65kDGVto-nHrNs9/edit) to find the data!
 
 
 
